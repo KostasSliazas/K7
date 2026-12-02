@@ -31,7 +31,7 @@
       this.delayShow = 1600; // Autoplay timeout
       this.extension = 'jpg'; // Additional extension for large resolution (empty = same image extension).
       this.container = 'images'; // Class name for the image container. If empty, all images are selected.
-      this.folder = 'hd/'; // Folder name or image prefix (prefix should not include '/').
+      this.folder = 'large/'; // Folder name or image prefix (prefix should not include '/').
       this.imagesArray = []; // Stores all `img` elements found in the container
       this.isAutoPlayOn = false; // State to track autoplay functionality
       this.isActive = false; // State to check if UI is active
@@ -183,7 +183,7 @@
       this.setDownloadText(fullNamePrefixed);
 
       img.onload = () => {
-        if (this.imgs !== img) return;
+        //if (this.imgs !== img) return;
         this.spin.className = 'n';
         if (this.isAutoPlayOn) this.autoPlayLoop();
       };
